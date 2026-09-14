@@ -1,0 +1,14 @@
+table {
+border-collapse: collapse; 
+width: 80%;
+align-items: center;
+}
+th, td {
+border: 1px solid black; 
+padding: 10px; 
+text-align: center;
+}
+tr:hover {
+background-color: #f2f2f2;
+}
+
