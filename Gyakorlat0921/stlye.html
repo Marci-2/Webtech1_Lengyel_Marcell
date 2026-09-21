@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS gyakorlat - 1</title>
+    <style>
+
+        body {
+            background-color: lightblue;
+        }
+
+
+        html {
+            font-size: 25px;
+        }
+
+
+        p {
+            color: lightgray;
+            text-align: center;
+        }
+
+        .blueClass {
+            color: blue;
+        }
+
+
+        #important {
+            font-size: 50px;
+        }
+
+
+        .borderClass {
+            border-width: 15px;
+            border-style: dotted;
+            border-color: black; 
+            padding: 10px;
+            margin: 10px;
+            border-radius: 5px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th, td {
+            border: 1px solid darkgray;
+            padding: 5px;
+            margin: 5px;
+            text-align: left;
+        }
+
+        th {
+            background-color: lightgreen;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        tbody tr:nth-child(odd) {
+            background-color: #ffffff;
+        }
+
+        tbody tr:hover {
+            background-color: rgb(255, 187, 0);
+        }
+    </style>
+</head>
+<body>
+
+    <p>Ez egy bekezdés, ami középre van igazítva és világosszürke a szövege.</p>
+
+    <h2 class="blueClass">Ez egy kék címsor</h2>
+    <p class="blueClass">Ez egy kék bekezdés</p>
+    <div class="blueClass">Ez egy kék div elem</div>
+    <br>
+    <div id="important">
+        Ez egy 'important' DIV (50px).
+    </div>
+    <br>
+    <div class="borderClass">
+        Ez a DIV tartalmazza a 15px-es pontozott keretet, 10px padding-et, 10px margin-t és 5px lekerekítést.
+    </div>  
+
+    <h2>Táblázat stílussal</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Név</th>
+                <th>Tantárgy</th>
+                <th>Jegy</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Kovács Péter</td>
+                <td>Webtechnológiák 1</td>
+                <td>5</td>
+            </tr>
+            <tr>
+                <td>Nagy Anna</td>
+                <td>Webtechnológiák 1</td>
+                <td>4</td>
+            </tr>
+            <tr>
+                <td>Szabó Gábor</td>
+                <td>Webtechnológiák 1</td>
+                <td>5</td>
+            </tr>
+            <tr>
+                <td>Tóth Benedek</td>
+                <td>Webtechnológiák 1</td>
+                <td>3</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
