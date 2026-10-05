@@ -59,7 +59,7 @@
             </div>
 
             <!--Check box-->
-            <div form-part>
+            <div class="form-part">
                 <label>
                     <input type="checkbox" name="adatkezeles" id="adatkezeles">
                     Elfogadom az adatkezelési tájékoztatót!
@@ -111,7 +111,7 @@
         const korVal = Number(kor.value);
         if (kor.value.trim() === '') {
             showError(kor, korError, 'Kor megadása kötelező!');
-        } else if (isNan(korVal) || korVal <= 18 || korVal >= 100) {
+        } else if (isNaN(korVal) || korVal <= 18 || korVal >= 100) {
             showError(kor, korError, 'A kornak 18 és 100 év közöttinek kell lennie!');
         }
         
@@ -149,7 +149,7 @@
         const diakigDB = /^\d{11}$/;
         if (diakig.value.trim() === '') {
             showError(diakig, diakigError, 'A diákigazolvány számának megadása kötelező');
-        } else if (!diakigDB.test(diakg.value.trim())) {
+        } else if (!diakigDB.test(diakig.value.trim())) {
             showError(diakig, diakigError, 'Pontosan 11 számjegyűnek kell lennie!')
         }
 
@@ -163,7 +163,6 @@
             alert('Az űrlap kitöltése sikeres volt!');
         }
     });
-
     </script>
 </body>
 </html>
