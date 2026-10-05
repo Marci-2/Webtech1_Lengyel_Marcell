@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diák űrlap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Diák adatai</h2>
+        <form id="studentForm"novalidate>
+            <div class="form-part">
+                <label for="nev">Név:</label>
+                <input type="text" id="nev" name="nev">
+                <span class="error-message" id="nevError"></span>
+            </div>
+
+            <div class="form-part">
+                <label for="lakcim">Lakcím:</label>
+                <input type="text" id="lakcim" name="lakcim">
+                <span class="error-message" id="lakcimError"></span>
+            </div>
+
+            <div class="form-part">
+                <label for="Kor">Kora:</label>
+                <input type="number" id="kor" name="kor">
+                <span class="error-message" id="korError"></span>
+            </div>
+
+            <div class="form-part">
+                <label for="anyjaNeve">Édesanyja neve:</label>
+                <input type="text" id="anyjaNeve" name="anyjaNeve">
+                <span class="error-message" id="anyjaNeveError"></span>
+            </div>
+
+            <div class="form-part">
+                <label for="egyetem">Egyetem neve:</label>
+                <input type="text" id="egyetem" name="egyetem">
+                <span class="error-message" id="egyetemError"></span>
+            </div>
+
+            <div class="form-part">
+                <label for="kar">Kar neve:</label>
+                <input type="text" id="kar" name="kar">
+                <span class="error-message" id="karError"></span>
+            </div>
+
+            <div class="form-part">
+                <label for="szak">Szak neve:</label>
+                <input type="text" id="szak" name="szak">
+                <span class="error-message" id="szakError"></span>
+            </div>
+
+            <div class="form-part">
+                <label for="diakig">Diákigazolvány száma:</label>
+                <input type="number" id="diakig" name="diakig">
+                <span class="error-message" id="diakigError"></span>
+            </div>
+
+            <!--Check box-->
+            <div form-part>
+                <label>
+                    <input type="checkbox" name="adatkezeles" id="adatkezeles">
+                    Elfogadom az adatkezelési tájékoztatót!
+                </label>
+                <span class="error-message" id="adatkezelesError"></span>
+            </div>
+            <button type="submit">Beküldés</button>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById('studentForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+
+        let isValid = true;
+        
+        function clearError(inputElem, errorElem) {
+                if (inputElem) {
+                    inputElem.classList.remove('input-error');
+                }
+                errorElem.textContent = '';
+            }
+        
+        function showError(inputElem, errorElem, message) {
+                if (inputElem) {
+                    inputElem.classList.add('input-error');
+                }
+                errorElem.textContent = message;
+                isValid = false;
+            }
+        
+        const nev = document.getElementById("nev");
+        const nevError = document.getElementById('nevError');
+            clearError(nev, nevError);
+            if (nev.value.trim() === '') {
+                showError(nev, nevError, 'A név megadása kötelező!');
+            }
+        
+        const lakcim = document.getElementById("lakcim");
+        const lakcimError = document.getElementById('lakcimError');
+            clearError(lakcim, lakcimError);
+            if (lakcim.value.trim() === '') {
+                showError(lakcim, lakcimError, 'A lakcím megadása kötelező!');
+            }
+    
+        const kor = document.getElementById("kor");
+        const korError = document.getElementById('korError');
+        clearError(kor, korError);
+        const korVal = Number(kor.value);
+        if (kor.value.trim() === '') {
+            showError(kor, korError, 'Kor megadása kötelező!');
+        } else if (isNan(korVal) || korVal <= 18 || korVal >= 100) {
+            showError(kor, korError, 'A kornak 18 és 100 év közöttinek kell lennie!');
+        }
+        
+        const anyjaNeve = document.getElementById('anyjaNeve');
+        const anyjaNeveError = document.getElementById('anyjaNeveError');
+            clearError(anyjaNeve, anyjaNeveError);
+            if (anyjaNeve.value.trim() === '') {
+                showError(anyjaNeve, anyjaNeveError, 'Az anyja nevének megadása kötelező!');
+        }
+
+        const egyetem = document.getElementById('egyetem');
+        const egyetemError = document.getElementById('egyetemError');
+            clearError(egyetem, egyetemError);
+            if (egyetem.value.trim() === '') {
+                showError(egyetem, egyetemError, 'Az egyetem nevének megadása kötelező!');
+        }
+
+        const kar = document.getElementById('kar');
+        const karError = document.getElementById('karError');
+            clearError(kar, karError);
+            if (kar.value.trim() === '') {
+                showError(kar, karError, 'A kar nevének megadása kötelező!');
+        }
+        
+        const szak = document.getElementById('szak');
+        const szakError = document.getElementById('szakError');
+            clearError(szak, szakError);
+            if (szak.value.trim() === '') {
+                showError(szak, szakError, 'A szak nevének megadása kötelező!');
+        }
+
+        const diakig = document.getElementById('diakig');
+        const diakigError = document.getElementById('diakigError');
+        clearError(diakig, diakigError);
+        const diakigDB = /^\d{11}$/;
+        if (diakig.value.trim() === '') {
+            showError(diakig, diakigError, 'A diákigazolvány számának megadása kötelező');
+        } else if (!diakigDB.test(diakg.value.trim())) {
+            showError(diakig, diakigError, 'Pontosan 11 számjegyűnek kell lennie!')
+        }
+
+        const adatkezeles = document.getElementById('adatkezeles');
+        const adatkezelesError = document.getElementById('adatkezelesError');
+            clearError(null, adatkezelesError);
+            if (!adatkezeles.checked) {
+                showError(null, adatkezelesError, 'Az adatkezelési szabályzat elfogadása kötelező!');
+            }
+        if (isValid) {
+            alert('Az űrlap kitöltése sikeres volt!');
+        }
+    });
+
+    </script>
+</body>
+</html>
