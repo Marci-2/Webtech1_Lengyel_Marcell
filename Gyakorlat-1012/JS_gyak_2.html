@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Gyakorlat 2</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #f4f4f9;
+        }
+
+        button {
+            padding: 8px 15px;
+            cursor: pointer;
+            background-color: gray;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+        .result {
+            margin-top: 10px;
+            padding: 10px;
+            background: #eef2f7;
+            border-left: 4px solid;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>JS Gyakorlat 2</h1>
+
+    <div>
+        <h3>Ember adatai objektumból</h3>
+        <button id="btnPerson">Ember adatainak kiírása</button>
+        <div id="personDiv" class="result">Még nincs kiírva adat.</div>
+    </div>
+
+    <div>
+        <h3>Véletlen szám generálása</h3>
+        <button id="btnRandom">Véletlen szám generálása</button>
+        <div id="randomDiv" class="result">Még nincs szám.</div>
+    </div>
+
+    <div>
+        <h3>Autók listázása</h3>
+        <button id="btnCars">Autók listázása</button>
+        <div id="carsDiv" class="result">Még nincs lista.</div>
+    </div>
+
+    <div>
+        <h3> Aktuális dátum</h3>
+        <button id="btnDate">Dátum megjelenítése</button>
+        <div id="dateDiv" class="result">Még nincs dátum.</div>
+    </div>
+
+    <script>
+        const ember = {
+            nev: "Kovács Anna",
+            eletkor: 22,
+            lakcim: "Budapest, Rákóczi út 10."
+        };
+
+        document.getElementById('btnPerson').addEventListener('click', function() {
+            const personDiv = document.getElementById('personDiv');
+            personDiv.innerHTML = `<strong>Név:</strong> ${ember.nev} <br>
+                                   <strong>Életkor:</strong> ${ember.eletkor} év <br>
+                                   <strong>Lakcím:</strong> ${ember.lakcim}`;
+        });
+
+        document.getElementById('btnRandom').addEventListener('click', function() {
+            const randomDiv = document.getElementById('randomDiv');
+            const randomNum = Math.floor(Math.random() * 100) + 1;
+            randomDiv.textContent = `A generált véletlen szám: ${randomNum}`;
+        });
+
+        const autok = [
+            { tipus: "Opel Astra", szin: "piros", evjarat: 2011 },
+            { tipus: "Ford Focus", szin: "kék", evjarat: 2016 },
+            { tipus: "Skoda Octavia", szin: "szürke", evjarat: 2019 },
+            { tipus: "Volkswagen Golf", szin: "fekete", evjarat: 2015 }
+        ];
+
+        document.getElementById('btnCars').addEventListener('click', function() {
+            const carsDiv = document.getElementById('carsDiv');
+            let htmlList = '<ul>';
+            autok.forEach(auto => {
+                htmlList += `<li>Típus: ${auto.tipus} | Szín: ${auto.szin} | Évjárat: ${auto.evjarat}</li>`;
+            });
+            htmlList += '</ul>';
+            carsDiv.innerHTML = htmlList;
+        });
+
+        document.getElementById('btnDate').addEventListener('click', function() {
+            const dateDiv = document.getElementById('dateDiv');
+            const now = new Date();
+            
+            const options = { year: 'numeric', month: 'long', day: 'numeric', weekday: 'long' };
+            const formattedDate = now.toLocaleDateString('hu-HU', options);
+            
+            dateDiv.textContent = `A mai dátum: ${formattedDate}`;
+        });
+    </script>
+</body>
+</html>
