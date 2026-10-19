@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS gyak 3 - Munkavállalók</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>JS gyak 3 - Munkavállalók</h2>
+
+        <div id="errorBox"></div>
+
+        <form id="workerForm" novalidate>
+            
+
+            <div class="form-group">
+                <label for="nev">Név:</label>
+                <input type="text" id="nev" name="nev">
+            </div>
+
+            <div class="form-group">
+                <label for="eletkor">Életkor:</label>
+                <input type="number" id="eletkor" name="eletkor">
+            </div>
+
+            <div class="form-group">
+                <label for="munkahely">Munkahely:</label>
+                <input type="text" id="munkahely" name="munkahely">
+            </div>
+
+            <div class="form-group">
+                <label for="fizetes">Fizetés (eFt):</label>
+                <input type="number" id="fizetes" name="fizetes">
+            </div>
+
+            <div class="form-group">
+                <label for="leiras">Munkaköri leírás:</label>
+                <textarea id="leiras" name="leiras"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="vegzettseg">Legmagasabb iskolai végzettség:</label>
+                <select id="vegzettseg" name="vegzettseg">
+                    <option value="">-- Kérjük, válassz --</option>
+                    <option value="altalanos">Általános iskola</option>
+                    <option value="erettsegi">Érettségi</option>
+                    <option value="bsc">BSc</option>
+                    <option value="msc">MSc</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Nem:</label>
+                <label><input type="checkbox" id="nemNo" name="nem" value="no"> Nő</label>
+                <label><input type="checkbox" id="nemFerfi" name="nem" value="ferfi"> Férfi</label>
+            </div>
+
+            <button type="submit">Adatok beküldése</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
