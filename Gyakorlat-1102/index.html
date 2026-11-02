@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Személyi adatok űrlap</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script> -->
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Személyi és Lakcím adatok</h2>
+        <form id="personForm" novalidate>
+
+            <div class="form-group">
+                <span class="error-text" id="nevError">A név megadása kötelező (min. 10 karakter)!</span>
+                <label for="nev">Név (min. 10 karakter):</label>
+                <input type="text" id="nev" name="nev">
+            </div>
+
+            <div class="form-group">
+                <span class="error-text" id="szulDatumError">A születési dátum megadása kötelező!</span>
+                <label for="szulDatum">Születési dátum:</label>
+                <input type="date" id="szulDatum" name="szulDatum">
+            </div>
+
+            <div class="form-group">
+                <span class="error-text" id="anyjaNeveError">Az anyja neve kötelező (min. 10 karakter)!</span>
+                <label for="anyjaNeve">Anyja neve (min. 10 karakter):</label>
+                <input type="text" id="anyjaNeve" name="anyjaNeve">
+            </div>
+
+            <div class="form-group">
+                <span class="error-text" id="tajError">A TAJ számnak pontosan 8 számjegyűnek kell lennie!</span>
+                <label for="taj">TAJ szám (8 számjegy):</label>
+                <input type="text" id="taj" name="taj">
+            </div>
+
+            <div class="form-group">
+                <span class="error-text" id="nemError">A nem kiválasztása kötelező!</span>
+                <label for="nem">Neme:</label>
+                <select id="nem" name="nem">
+                    <option value="">-- Válassz --</option>
+                    <option value="no">Nő</option>
+                    <option value="ferfi">Férfi</option>
+                </select>
+            </div>
+
+            <hr>
+            <h3>Lakcím adatok</h3>
+
+            <div class="form-group">
+                <span class="error-text" id="irszError">Az irányítószám pontosan 4 karakter kell legyen!</span>
+                <label for="irsz">Irányítószám (4 karakter):</label>
+                <input type="text" id="irsz" name="irsz">
+            </div>
+
+            <div class="form-group">
+                <span class="error-text" id="telepulesError">A település neve kötelező (min. 2 karakter)!</span>
+                <label for="telepules">Település (min. 2 karakter):</label>
+                <input type="text" id="telepules" name="telepules">
+            </div>
+
+            <div class="form-group">
+                <span class="error-text" id="utcaError">Az utca neve kötelező (min. 2 karakter)!</span>
+                <label for="utca">Utca (min. 2 karakter):</label>
+                <input type="text" id="utca" name="utca">
+            </div>
+
+            <div class="form-group">
+                <span class="error-text" id="hazszamError">A házszámnak legalább 1-nek kell lennie!</span>
+                <label for="hazszam">Házszám (min. 1):</label>
+                <input type="number" id="hazszam" name="hazszam">
+            </div>
+
+            <div class="form-group">
+                <label for="egyebLakcim">Lépcsőház, emelet (nem kötelező):</label>
+                <input type="text" id="egyebLakcim" name="egyebLakcim">
+            </div>
+
+            <button type="submit">Adatok ellenőrzése és beküldése</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
