@@ -1,21 +1,5 @@
 # AutoDrive – beadandó
 
-**Indítás VS Code-ban:** File → Open Folder → ezt a mappát. Telepítsd a *Live Server* bővítményt
-(a VS Code fel is ajánlja), majd jobb klikk az `index.html`-en → **Open with Live Server**.
-(Bővítmény nélkül is működik: dupla katt az `index.html`-re.)
-
-## Mappaszerkezet
-```
-index.html      Főoldal
-flotta.html     Autók táblázatban
-rolunk.html     Cégbemutató, GYIK
-uralap.html     Igénylő űrlap
-css/style.css   Közös stílusok
-js/script.js    Saját JavaScript + jQuery kód
-js/jquery-3.7.1.min.js
-img/            Autóképek
-```
-
 ## Követelmények – hol találhatók
 
 ### HTML
