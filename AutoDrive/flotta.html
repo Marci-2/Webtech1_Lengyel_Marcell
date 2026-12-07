@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoDrive – Flotta</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .tabla-keret {
+            overflow-x: auto;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+        }
+        .vetelar {
+            color: #16a34a;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="fejlec">
+        <div class="tartalom">
+            <a href="index.html" id="logo">Auto<span>Drive</span></a>
+            <nav>
+                <ul id="menu">
+                    <li><a href="index.html">Főoldal</a></li>
+                    <li><a href="flotta.html">Flotta</a></li>
+                    <li><a href="rolunk.html">Rólunk</a></li>
+                    <li><a href="uralap.html">Igénylés</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="oldalcim">
+        <div class="tartalom">
+            <h1>Flotta és árak</h1>
+            <p>Minden autónk kibérelhető és megvásárolható.</p>
+        </div>
+    </div>
+
+    <main class="tartalom">
+
+        <div class="doboz">
+            <p>
+                Az alábbi táblázatban a napi bérleti díjat és a vételárat is megtalálod. Jelenleg
+                <span id="auto-db">0</span> autó közül választhatsz. Az árak bruttó árak, a bérleti díj
+                tartalmazza a biztosítást is.
+            </p>
+        </div>
+
+        <div class="tabla-keret">
+            <table id="auto-tabla">
+                <tr>
+                    <th>Kép</th>
+                    <th>Típus</th>
+                    <th>Évjárat</th>
+                    <th>Üzemanyag</th>
+                    <th>Váltó</th>
+                    <th>Bérlés / nap</th>
+                    <th>Vételár</th>
+                </tr>
+                <tr>
+                    <td><img src="img/skoda-octavia.svg" alt="Škoda Octavia Combi"></td>
+                    <td>Škoda Octavia Combi</td>
+                    <td>2021</td>
+                    <td><span class="cimke">Dízel</span></td>
+                    <td>Automata</td>
+                    <td class="ar">14 900 Ft</td>
+                    <td class="vetelar">7 490 000 Ft</td>
+                </tr>
+                <tr>
+                    <td><img src="img/toyota-corolla.svg" alt="Toyota Corolla Hybrid"></td>
+                    <td>Toyota Corolla Hybrid</td>
+                    <td>2022</td>
+                    <td><span class="cimke">Hibrid</span></td>
+                    <td>Automata</td>
+                    <td class="ar">16 500 Ft</td>
+                    <td class="vetelar">8 950 000 Ft</td>
+                </tr>
+                <tr>
+                    <td><img src="img/vw-golf.svg" alt="Volkswagen Golf 8"></td>
+                    <td>Volkswagen Golf 8</td>
+                    <td>2020</td>
+                    <td><span class="cimke">Benzin</span></td>
+                    <td>Kézi</td>
+                    <td class="ar">12 900 Ft</td>
+                    <td class="vetelar">6 290 000 Ft</td>
+                </tr>
+                <tr>
+                    <td><img src="img/kia-sportage.svg" alt="Kia Sportage"></td>
+                    <td>Kia Sportage</td>
+                    <td>2023</td>
+                    <td><span class="cimke">Benzin</span></td>
+                    <td>Automata</td>
+                    <td class="ar">21 900 Ft</td>
+                    <td class="vetelar">11 800 000 Ft</td>
+                </tr>
+                <tr>
+                    <td><img src="img/tesla-model3.svg" alt="Tesla Model 3"></td>
+                    <td>Tesla Model 3</td>
+                    <td>2021</td>
+                    <td><span class="cimke">Elektromos</span></td>
+                    <td>Automata</td>
+                    <td class="ar">24 900 Ft</td>
+                    <td class="vetelar">12 400 000 Ft</td>
+                </tr>
+                <tr>
+                    <td><img src="img/suzuki-vitara.svg" alt="Suzuki Vitara 4x4"></td>
+                    <td>Suzuki Vitara 4x4</td>
+                    <td>2019</td>
+                    <td><span class="cimke">Benzin</span></td>
+                    <td>Kézi</td>
+                    <td class="ar">11 500 Ft</td>
+                    <td class="vetelar">5 190 000 Ft</td>
+                </tr>
+                <tr>
+                    <td><img src="img/ford-focus.svg" alt="Ford Focus Kombi"></td>
+                    <td>Ford Focus Kombi</td>
+                    <td>2020</td>
+                    <td><span class="cimke">Dízel</span></td>
+                    <td>Kézi</td>
+                    <td class="ar">12 500 Ft</td>
+                    <td class="vetelar">5 890 000 Ft</td>
+                </tr>
+                <tr>
+                    <td><img src="img/bmw-320d.svg" alt="BMW 320d"></td>
+                    <td>BMW 320d</td>
+                    <td>2021</td>
+                    <td><span class="cimke">Dízel</span></td>
+                    <td>Automata</td>
+                    <td class="ar">23 900 Ft</td>
+                    <td class="vetelar">10 900 000 Ft</td>
+                </tr>
+                <tr>
+                    <td><img src="img/dacia-duster.svg" alt="Dacia Duster"></td>
+                    <td>Dacia Duster</td>
+                    <td>2022</td>
+                    <td><span class="cimke">Benzin</span></td>
+                    <td>Kézi</td>
+                    <td class="ar">13 900 Ft</td>
+                    <td class="vetelar">5 990 000 Ft</td>
+                </tr>
+                <tr>
+                    <td><img src="img/renault-clio.svg" alt="Renault Clio"></td>
+                    <td>Renault Clio</td>
+                    <td>2021</td>
+                    <td><span class="cimke">Benzin</span></td>
+                    <td>Kézi</td>
+                    <td class="ar">9 900 Ft</td>
+                    <td class="vetelar">4 290 000 Ft</td>
+                </tr>
+            </table>
+        </div>
+
+        <p style="font-size: 14px; color: #64748b; margin-top: 10px;">
+            * 7 napnál hosszabb bérlés esetén 10% kedvezmény jár.
+        </p>
+
+        <p style="margin-top: 24px;">
+            <a href="uralap.html" class="gomb">Kérem az egyiket!</a>
+        </p>
+
+    </main>
+
+    <footer id="lablec">
+        <p>AutoDrive Kft. · 1117 Budapest, Infopark sétány 7. · <a href="mailto:info@autodrive.hu">info@autodrive.hu</a></p>
+    </footer>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoDrive – Igénylés</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        #urlap-doboz {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .ket-mezo {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0 16px;
+        }
+        .gombok {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        #auto-ikon {
+            width: 90px;
+            position: relative;
+            left: 0;
+            transform: scaleX(-1);
+        }
+        @media (max-width: 600px) {
+            .ket-mezo { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="fejlec">
+        <div class="tartalom">
+            <a href="index.html" id="logo">Auto<span>Drive</span></a>
+            <nav>
+                <ul id="menu">
+                    <li><a href="index.html">Főoldal</a></li>
+                    <li><a href="flotta.html">Flotta</a></li>
+                    <li><a href="rolunk.html">Rólunk</a></li>
+                    <li><a href="uralap.html">Igénylés</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="oldalcim">
+        <div class="tartalom">
+            <h1>Igénylés</h1>
+            <p>Töltsd ki az űrlapot, és 2 órán belül visszahívunk.</p>
+        </div>
+    </div>
+
+    <main class="tartalom">
+        <div class="doboz" id="urlap-doboz">
+
+            <img src="img/vw-golf.svg" alt="Kis autó" id="auto-ikon">
+
+            <form id="igenyles" novalidate>
+
+                <div class="ket-mezo">
+                    <div class="mezo">
+                        <label for="nev">Teljes név *</label>
+                        <input type="text" id="nev" placeholder="pl. Kiss Anna">
+                    </div>
+                    <div class="mezo">
+                        <label for="email">E-mail cím *</label>
+                        <input type="email" id="email" placeholder="pl. anna@pelda.hu">
+                    </div>
+                </div>
+
+                <div class="mezo">
+                    <label>Mit szeretnél? *</label>
+                    <div class="valasztok" id="igeny-mezo">
+                        <label><input type="radio" name="igeny" value="Kölcsönzés"> Kölcsönzés</label>
+                        <label><input type="radio" name="igeny" value="Vásárlás"> Vásárlás</label>
+                    </div>
+                </div>
+
+                <div class="ket-mezo">
+                    <div class="mezo">
+                        <label for="datum">Átvétel dátuma *</label>
+                        <input type="date" id="datum">
+                    </div>
+                    <div class="mezo">
+                        <label for="szin">Kedvenc autószín</label>
+                        <input type="color" id="szin" value="#2563eb">
+                    </div>
+                </div>
+
+                <div class="mezo">
+                    <label for="uzenet">Melyik autó érdekel, és mire használnád? *</label>
+                    <textarea id="uzenet" placeholder="pl. A Toyota Corollát bérelnám 5 napra egy családi nyaraláshoz."></textarea>
+                </div>
+
+                <div class="mezo">
+                    <label style="font-weight: normal;">
+                        <input type="checkbox" id="feltetel"> Elfogadom a bérlési és vásárlási feltételeket. *
+                    </label>
+                </div>
+
+                <div class="gombok">
+                    <button type="submit" class="gomb">Elküldöm</button>
+                    <button type="reset" class="gomb gomb-szurke">Törlés</button>
+                    <button type="button" class="gomb gomb-sotet" id="animacio-gomb">Animáció</button>
+                </div>
+
+                <p style="font-size: 13px; color: #64748b;">A *-gal jelölt mezők kitöltése kötelező.</p>
+            </form>
+
+            <div id="siker"></div>
+        </div>
+    </main>
+
+    <footer id="lablec">
+        <p>AutoDrive Kft. · 1117 Budapest, Infopark sétány 7. · <a href="mailto:info@autodrive.hu">info@autodrive.hu</a></p>
+    </footer>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

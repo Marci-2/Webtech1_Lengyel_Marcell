@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Renault Clio">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf5df"/><stop offset="1" stop-color="#efe2b0"/></linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>
+</defs>
+<rect width="400" height="240" fill="url(#bg)"/>
+<rect y="200" width="400" height="40" fill="#000" fill-opacity=".06"/>
+<ellipse cx="202" cy="203" rx="175" ry="9" fill="#000" fill-opacity=".22"/>
+<path d="M40 172 L40 146 Q42 130 66 126 L124 120 L164 88 Q174 81 188 81 L300 81 Q318 81 330 96 L352 124 Q362 132 362 150 L362 172 Z" fill="#e9b824"/>
+<path d="M40 172 L40 146 Q42 130 66 126 L124 120 L164 88 Q174 81 188 81 L300 81 Q318 81 330 96 L352 124 Q362 132 362 150 L362 172 Z" fill="url(#shine)"/>
+<path d="M134 120 L168 93 Q176 87 188 87 L296 87 Q310 87 320 100 L336 120 Z" fill="#cfe3ef"/>
+<path d="M134 120 L168 93 Q176 87 188 87 L296 87 Q310 87 320 100 L336 120 Z" fill="#0b2233" fill-opacity=".35"/>
+<rect x="232" y="84" width="6" height="36" fill="#e9b824"/>
+<line x1="155" y1="122" x2="155" y2="166" stroke="#000" stroke-opacity=".18" stroke-width="1.5"/><rect x="213" y="132" width="14" height="4" rx="2" fill="#000" fill-opacity=".25"/>
+<rect x="28" y="134" width="16" height="8" rx="3" fill="#fff6c8"/>
+<rect x="346" y="132" width="12" height="10" rx="2" fill="#d8312b"/>
+<rect x="42" y="162" width="318" height="5" fill="#000" fill-opacity=".2"/>
+<circle cx="100" cy="172" r="32" fill="#1c1f24"/><circle cx="100" cy="172" r="27" fill="#2b2f36"/><circle cx="100" cy="172" r="15.7" fill="#c9ced6"/><circle cx="100" cy="172" r="11.7" fill="none" stroke="#9aa1ab" stroke-width="2" stroke-dasharray="4 4"/><circle cx="100" cy="172" r="5" fill="#6b727c"/><circle cx="300" cy="172" r="32" fill="#1c1f24"/><circle cx="300" cy="172" r="27" fill="#2b2f36"/><circle cx="300" cy="172" r="15.7" fill="#c9ced6"/><circle cx="300" cy="172" r="11.7" fill="none" stroke="#9aa1ab" stroke-width="2" stroke-dasharray="4 4"/><circle cx="300" cy="172" r="5" fill="#6b727c"/>
+</svg>

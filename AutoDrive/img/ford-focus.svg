@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Ford Focus Kombi">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef1f4"/><stop offset="1" stop-color="#d5dbe2"/></linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>
+</defs>
+<rect width="400" height="240" fill="url(#bg)"/>
+<rect y="200" width="400" height="40" fill="#000" fill-opacity=".06"/>
+<ellipse cx="202" cy="203" rx="175" ry="9" fill="#000" fill-opacity=".22"/>
+<path d="M28 172 L28 146 Q30 130 56 126 L116 120 L156 88 Q166 81 180 81 L344 81 Q358 81 362 96 L372 128 Q376 136 376 150 L376 172 Z" fill="#7b8794"/>
+<path d="M28 172 L28 146 Q30 130 56 126 L116 120 L156 88 Q166 81 180 81 L344 81 Q358 81 362 96 L372 128 Q376 136 376 150 L376 172 Z" fill="url(#shine)"/>
+<path d="M126 120 L160 93 Q168 87 180 87 L340 87 Q350 87 354 100 L360 120 Z" fill="#cfe3ef"/>
+<path d="M126 120 L160 93 Q168 87 180 87 L340 87 Q350 87 354 100 L360 120 Z" fill="#0b2233" fill-opacity=".35"/>
+<rect x="212" y="84" width="6" height="36" fill="#7b8794"/><rect x="297" y="84" width="6" height="36" fill="#7b8794"/>
+<line x1="150" y1="122" x2="150" y2="166" stroke="#000" stroke-opacity=".18" stroke-width="1.5"/><rect x="193" y="132" width="14" height="4" rx="2" fill="#000" fill-opacity=".25"/><line x1="215" y1="122" x2="215" y2="166" stroke="#000" stroke-opacity=".18" stroke-width="1.5"/><rect x="278" y="132" width="14" height="4" rx="2" fill="#000" fill-opacity=".25"/>
+<rect x="28" y="134" width="16" height="8" rx="3" fill="#fff6c8"/>
+<rect x="360" y="132" width="12" height="10" rx="2" fill="#d8312b"/>
+<rect x="30" y="162" width="344" height="5" fill="#000" fill-opacity=".2"/>
+<circle cx="100" cy="172" r="32" fill="#1c1f24"/><circle cx="100" cy="172" r="27" fill="#2b2f36"/><circle cx="100" cy="172" r="15.7" fill="#c9ced6"/><circle cx="100" cy="172" r="11.7" fill="none" stroke="#9aa1ab" stroke-width="2" stroke-dasharray="4 4"/><circle cx="100" cy="172" r="5" fill="#6b727c"/><circle cx="300" cy="172" r="32" fill="#1c1f24"/><circle cx="300" cy="172" r="27" fill="#2b2f36"/><circle cx="300" cy="172" r="15.7" fill="#c9ced6"/><circle cx="300" cy="172" r="11.7" fill="none" stroke="#9aa1ab" stroke-width="2" stroke-dasharray="4 4"/><circle cx="300" cy="172" r="5" fill="#6b727c"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Dacia Duster">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3ede3"/><stop offset="1" stop-color="#e0d3bd"/></linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>
+</defs>
+<rect width="400" height="240" fill="url(#bg)"/>
+<rect y="200" width="400" height="40" fill="#000" fill-opacity=".06"/>
+<ellipse cx="202" cy="203" rx="175" ry="9" fill="#000" fill-opacity=".22"/>
+<path d="M30 168 L30 132 Q32 116 58 112 L116 106 L150 72 Q160 64 176 64 L330 64 Q348 64 354 80 L366 110 Q374 118 374 136 L374 168 Z" fill="#9a7b4f"/>
+<path d="M30 168 L30 132 Q32 116 58 112 L116 106 L150 72 Q160 64 176 64 L330 64 Q348 64 354 80 L366 110 Q374 118 374 136 L374 168 Z" fill="url(#shine)"/>
+<path d="M126 106 L156 77 Q164 70 176 70 L326 70 Q340 70 344 82 L354 106 Z" fill="#cfe3ef"/>
+<path d="M126 106 L156 77 Q164 70 176 70 L326 70 Q340 70 344 82 L354 106 Z" fill="#0b2233" fill-opacity=".35"/>
+<rect x="222" y="70" width="6" height="36" fill="#9a7b4f"/><rect x="297" y="70" width="6" height="36" fill="#9a7b4f"/>
+<line x1="150" y1="108" x2="150" y2="164" stroke="#000" stroke-opacity=".18" stroke-width="1.5"/><rect x="203" y="118" width="14" height="4" rx="2" fill="#000" fill-opacity=".25"/><line x1="225" y1="108" x2="225" y2="164" stroke="#000" stroke-opacity=".18" stroke-width="1.5"/><rect x="278" y="118" width="14" height="4" rx="2" fill="#000" fill-opacity=".25"/>
+<rect x="28" y="120" width="16" height="8" rx="3" fill="#fff6c8"/>
+<rect x="360" y="118" width="12" height="10" rx="2" fill="#d8312b"/>
+<rect x="30" y="160" width="344" height="5" fill="#000" fill-opacity=".2"/>
+<circle cx="100" cy="170" r="35" fill="#1c1f24"/><circle cx="100" cy="170" r="30" fill="#2b2f36"/><circle cx="100" cy="170" r="17.4" fill="#c9ced6"/><circle cx="100" cy="170" r="13.4" fill="none" stroke="#9aa1ab" stroke-width="2" stroke-dasharray="4 4"/><circle cx="100" cy="170" r="5" fill="#6b727c"/><circle cx="300" cy="170" r="35" fill="#1c1f24"/><circle cx="300" cy="170" r="30" fill="#2b2f36"/><circle cx="300" cy="170" r="17.4" fill="#c9ced6"/><circle cx="300" cy="170" r="13.4" fill="none" stroke="#9aa1ab" stroke-width="2" stroke-dasharray="4 4"/><circle cx="300" cy="170" r="5" fill="#6b727c"/>
+</svg>
