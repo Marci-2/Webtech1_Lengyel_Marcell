@@ -2,25 +2,25 @@ $(document).ready(function () {
 
     $("h1").hide().fadeIn(800);
 
-    const oldal = window.location.pathname.split("/").pop() || "index.html";
+    const currentPage = window.location.pathname.split("/").pop() || "index.html";
     $("#menu a").each(function () {
-        if ($(this).attr("href") === oldal) {
-            $(this).addClass("aktiv");
+        if ($(this).attr("href") === currentPage) {
+            $(this).addClass("active");
         }
     });
 
-    const ujBekezdes = document.createElement("p");
-    ujBekezdes.textContent = "© " + new Date().getFullYear() + " AutoDrive Kft. – Minden jog fenntartva.";
-    ujBekezdes.style.margin = "0";
-    document.getElementById("lablec").appendChild(ujBekezdes);
+    const newParagraph = document.createElement("p");
+    newParagraph.textContent = "© " + new Date().getFullYear() + " AutoDrive Kft. – Minden jog fenntartva.";
+    newParagraph.style.margin = "0";
+    document.getElementById("footer").appendChild(newParagraph);
 
 
-    $(".auto-kartya").hide().each(function (i) {
+    $(".car-card").hide().each(function (i) {
         $(this).delay(120 * i).fadeIn(500);
     });
 
-    $("#feltetel-gomb").click(function () {
-        $("#feltetelek").slideToggle(400);
+    $("#terms-btn").click(function () {
+        $("#terms").slideToggle(400);
 
         if ($(this).text() === "Bérlési feltételek mutatása") {
             $(this).text("Bérlési feltételek elrejtése");
@@ -30,157 +30,157 @@ $(document).ready(function () {
     });
 
 
-    if (document.getElementById("auto-tabla")) {
-        const sorok = document.getElementById("auto-tabla").getElementsByTagName("tr");
-        document.getElementById("auto-db").textContent = sorok.length - 1;
+    if (document.getElementById("car-table")) {
+        const rows = document.getElementById("car-table").getElementsByTagName("tr");
+        document.getElementById("car-count").textContent = rows.length - 1;
 
-        const arak = document.getElementsByClassName("ar");
-        let legolcsobb = arak[0];
-        for (let i = 0; i < arak.length; i++) {
-            const ertek = parseInt(arak[i].textContent.replace(/\D/g, ""));
-            const eddigi = parseInt(legolcsobb.textContent.replace(/\D/g, ""));
-            if (ertek < eddigi) {
-                legolcsobb = arak[i];
+        const prices = document.getElementsByClassName("price");
+        let cheapest = prices[0];
+        for (let i = 0; i < prices.length; i++) {
+            const value = parseInt(prices[i].textContent.replace(/\D/g, ""));
+            const lowestSoFar = parseInt(cheapest.textContent.replace(/\D/g, ""));
+            if (value < lowestSoFar) {
+                cheapest = prices[i];
             }
         }
 
         $("<span>")
             .text(" Legolcsóbb!")
-            .addClass("kiemeles")
+            .addClass("highlight")
             .css("font-size", "12px")
             .hide()
-            .appendTo(legolcsobb)
+            .appendTo(cheapest)
             .fadeIn(1000);
     }
 
 
-    $(".kerdes").click(function () {
-        $(this).next(".valasz").slideToggle(300);
+    $(".question").click(function () {
+        $(this).next(".answer").slideToggle(300);
     });
 
 
-    if ($("#igenyles").length) {
+    if ($("#request-form").length) {
 
-        function hibaKiir(mezo, szoveg) {
-            $(mezo).addClass("hibas");
+        function showError(field, message) {
+            $(field).addClass("invalid");
             $("<span>")
-                .addClass("hiba")
-                .text(szoveg)
+                .addClass("error")
+                .text(message)
                 .hide()
-                .insertAfter(mezo)
+                .insertAfter(field)
                 .fadeIn(300);
         }
 
-        function hibaTorol(mezo) {
-            $(mezo).removeClass("hibas");
-            $(mezo).next(".hiba").remove();
+        function clearError(field) {
+            $(field).removeClass("invalid");
+            $(field).next(".error").remove();
         }
 
-        $("#nev, #email, #datum, #uzenet").on("input change", function () {
-            hibaTorol(this);
+        $("#name, #email, #date, #message").on("input change", function () {
+            clearError(this);
         });
-        $("input[name='igeny']").change(function () {
-            hibaTorol("#igeny-mezo");
+        $("input[name='request-type']").change(function () {
+            clearError("#request-type-field");
         });
-        $("#feltetel").change(function () {
-            hibaTorol($("#feltetel").parent());
+        $("#accept-terms").change(function () {
+            clearError($("#accept-terms").parent());
         });
 
         // Űrlap ellenőrzése: hiba esetén üzenet + piros keret a mezőn
-        $("#igenyles").submit(function (e) {
+        $("#request-form").submit(function (e) {
             e.preventDefault();
-            $(".hibas").removeClass("hibas");
-            $(".hiba").remove();
+            $(".invalid").removeClass("invalid");
+            $(".error").remove();
 
-            let hibaDb = 0;
-            const nev = $("#nev").val().trim();
+            let errorCount = 0;
+            const name = $("#name").val().trim();
             const email = $("#email").val().trim();
-            const igeny = $("input[name='igeny']:checked").val();
-            const datum = $("#datum").val();
-            const uzenet = $("#uzenet").val().trim();
+            const requestType = $("input[name='request-type']:checked").val();
+            const date = $("#date").val();
+            const message = $("#message").val().trim();
 
-            if (nev === "") {
-                hibaKiir("#nev", "Add meg a neved!");
-                hibaDb++;
-            } else if (nev.split(/\s+/).length < 2) {
-                hibaKiir("#nev", "Add meg a teljes neved (vezeték- és keresztnév)!");
-                hibaDb++;
+            if (name === "") {
+                showError("#name", "Add meg a neved!");
+                errorCount++;
+            } else if (name.split(/\s+/).length < 2) {
+                showError("#name", "Add meg a teljes neved (vezeték- és keresztnév)!");
+                errorCount++;
             }
 
-            const emailMinta = /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i;
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i;
             if (email === "") {
-                hibaKiir("#email", "Add meg az e-mail címed!");
-                hibaDb++;
-            } else if (!emailMinta.test(email)) {
-                hibaKiir("#email", "Hibás e-mail cím (pl. nev@pelda.hu)!");
-                hibaDb++;
+                showError("#email", "Add meg az e-mail címed!");
+                errorCount++;
+            } else if (!emailPattern.test(email)) {
+                showError("#email", "Hibás e-mail cím (pl. nev@pelda.hu)!");
+                errorCount++;
             }
 
-            if (!igeny) {
-                hibaKiir("#igeny-mezo", "Válaszd ki: kölcsönzés vagy vásárlás?");
-                hibaDb++;
+            if (!requestType) {
+                showError("#request-type-field", "Válaszd ki: kölcsönzés vagy vásárlás?");
+                errorCount++;
             }
 
-            const ma = new Date();
-            ma.setHours(0, 0, 0, 0);
-            if (datum === "") {
-                hibaKiir("#datum", "Válassz dátumot!");
-                hibaDb++;
-            } else if (new Date(datum + "T00:00:00") < ma) {
-                hibaKiir("#datum", "A dátum nem lehet a mai napnál korábbi!");
-                hibaDb++;
+            const today = new Date();
+            today.setHours(0, 0, 0, 0);
+            if (date === "") {
+                showError("#date", "Válassz dátumot!");
+                errorCount++;
+            } else if (new Date(date + "T00:00:00") < today) {
+                showError("#date", "A dátum nem lehet a mai napnál korábbi!");
+                errorCount++;
             }
 
-            if (uzenet.length < 10) {
-                hibaKiir("#uzenet", "Írj legalább 10 karaktert!");
-                hibaDb++;
+            if (message.length < 10) {
+                showError("#message", "Írj legalább 10 karaktert!");
+                errorCount++;
             }
 
-            if (!$("#feltetel").is(":checked")) {
-                hibaKiir($("#feltetel").parent(), "A feltételeket el kell fogadnod!");
-                hibaDb++;
+            if (!$("#accept-terms").is(":checked")) {
+                showError($("#accept-terms").parent(), "A feltételeket el kell fogadnod!");
+                errorCount++;
             }
 
-            if (hibaDb === 0) {
-                const szin = $("#szin").val();
-                const datumSzoveg = new Date(datum + "T00:00:00").toLocaleDateString("hu-HU");
+            if (errorCount === 0) {
+                const color = $("#color").val();
+                const dateText = new Date(date + "T00:00:00").toLocaleDateString("hu-HU");
 
-                $("#siker").html(
-                    "<h3>Köszönjük, <span id='nev-kiir'></span>! Igénylésed megérkezett.</h3>" +
+                $("#success").html(
+                    "<h3>Köszönjük, <span id='name-output'></span>! Igénylésed megérkezett.</h3>" +
                     "<ul>" +
-                    "<li><strong>E-mail:</strong> <span id='email-kiir'></span></li>" +
-                    "<li><strong>Igény:</strong> " + igeny + "</li>" +
-                    "<li><strong>Dátum:</strong> " + datumSzoveg + "</li>" +
-                    "<li><strong>Kedvenc szín:</strong> <span style='display:inline-block;width:14px;height:14px;border-radius:3px;background:" + szin + "'></span> " + szin + "</li>" +
-                    "<li><strong>Üzenet:</strong> <span id='uzenet-kiir'></span></li>" +
+                    "<li><strong>E-mail:</strong> <span id='email-output'></span></li>" +
+                    "<li><strong>Igény:</strong> " + requestType + "</li>" +
+                    "<li><strong>Dátum:</strong> " + dateText + "</li>" +
+                    "<li><strong>Kedvenc szín:</strong> <span style='display:inline-block;width:14px;height:14px;border-radius:3px;background:" + color + "'></span> " + color + "</li>" +
+                    "<li><strong>Üzenet:</strong> <span id='message-output'></span></li>" +
                     "</ul>" +
-                    "<button type='button' class='gomb gomb-szurke' id='uj-igenyles'>Új igénylés</button>"
+                    "<button type='button' class='btn btn-gray' id='new-request-btn'>Új igénylés</button>"
                 );
-                $("#nev-kiir").text(nev);
-                $("#email-kiir").text(email);
-                $("#uzenet-kiir").text(uzenet);
+                $("#name-output").text(name);
+                $("#email-output").text(email);
+                $("#message-output").text(message);
 
-                $("#igenyles").slideUp(400);
-                $("#siker").slideDown(600);
+                $("#request-form").slideUp(400);
+                $("#success").slideDown(600);
             }
         });
 
-        $(document).on("click", "#uj-igenyles", function () {
-            $("#igenyles")[0].reset();
-            $("#siker").slideUp(400);
-            $("#igenyles").slideDown(400);
+        $(document).on("click", "#new-request-btn", function () {
+            $("#request-form")[0].reset();
+            $("#success").slideUp(400);
+            $("#request-form").slideDown(400);
         });
 
-        $("#igenyles").on("reset", function () {
-            $(".hibas").removeClass("hibas");
-            $(".hiba").remove();
+        $("#request-form").on("reset", function () {
+            $(".invalid").removeClass("invalid");
+            $(".error").remove();
         });
 
-        $("#animacio-gomb").click(function () {
-            const ut = $("#urlap-doboz").width() - $("#auto-ikon").width();
-            $("#auto-ikon")
+        $("#animation-btn").click(function () {
+            const distance = $("#form-box").width() - $("#car-icon").width();
+            $("#car-icon")
                 .stop(true)
-                .animate({ left: ut }, 1500)
+                .animate({ left: distance }, 1500)
                 .animate({ left: 0 }, 1500);
         });
     }

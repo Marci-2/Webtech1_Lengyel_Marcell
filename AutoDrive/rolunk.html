@@ -6,39 +6,39 @@
     <title>AutoDrive – Rólunk</title>
     <link rel="stylesheet" href="css/style.css">
     <style>
-        .ket-oszlop {
+        .two-columns {
             display: grid;
             grid-template-columns: 3fr 2fr;
             gap: 24px;
         }
-        #telephely-kep {
+        #site-image {
             width: 100%;
             border-radius: 10px;
         }
-        .kerdes {
+        .question {
             cursor: pointer;
             margin: 0;
             padding: 12px 0;
             border-bottom: 1px solid #e2e8f0;
             font-size: 17px;
         }
-        .kerdes:hover {
+        .question:hover {
             color: #2563eb;
         }
-        .valasz {
+        .answer {
             display: none;
             padding: 10px 0;
             margin: 0;
         }
         @media (max-width: 700px) {
-            .ket-oszlop { grid-template-columns: 1fr; }
+            .two-columns { grid-template-columns: 1fr; }
         }
     </style>
 </head>
 <body>
 
-    <header id="fejlec">
-        <div class="tartalom">
+    <header id="header">
+        <div class="container">
             <a href="index.html" id="logo">Auto<span>Drive</span></a>
             <nav>
                 <ul id="menu">
@@ -51,16 +51,16 @@
         </div>
     </header>
 
-    <div class="oldalcim">
-        <div class="tartalom">
+    <div class="page-title">
+        <div class="container">
             <h1>Rólunk</h1>
             <p>Családi vállalkozás, több mint 10 év tapasztalattal.</p>
         </div>
     </div>
 
-    <main class="tartalom">
+    <main class="container">
 
-        <div class="doboz ket-oszlop">
+        <div class="box two-columns">
             <div>
                 <h2>A történetünk</h2>
                 <p>
@@ -69,17 +69,17 @@
                     amelyet bérelt. Így 2016-ban elindítottuk a használtautó-értékesítést is.
                 </p>
                 <p>
-                    Ma <span class="kiemeles">több mint 120 autóval</span> és 18 munkatárssal dolgozunk
+                    Ma <span class="highlight">több mint 120 autóval</span> és 18 munkatárssal dolgozunk
                     Budapesten. Saját szervizünkben minden autót átvizsgálunk, mielőtt kiadjuk vagy eladjuk.
                 </p>
             </div>
             <div>
-                <img id="telephely-kep" src="img/telephely.svg" alt="Az AutoDrive budapesti telephelye szervizzel és parkoló autókkal">
+                <img id="site-image" src="img/telephely.svg" alt="Az AutoDrive budapesti telephelye szervizzel és parkoló autókkal">
                 <p style="font-size: 14px; color: #64748b; text-align: center;">Telephelyünk Budapesten, az Infopark mellett</p>
             </div>
         </div>
 
-        <div class="doboz">
+        <div class="box">
             <h2>Értékeink</h2>
             <ul>
                 <li><strong>Őszinteség:</strong> minden ismert hibát feltüntetünk az autó adatlapján.</li>
@@ -88,16 +88,16 @@
             </ul>
         </div>
 
-        <div class="doboz">
+        <div class="box">
             <h2>Gyakori kérdések</h2>
-            <h3 class="kerdes">Milyen papírok kellenek a bérléshez?</h3>
-            <p class="valasz">Személyi igazolvány, legalább 2 éves jogosítvány és egy bankkártya a kaucióhoz.</p>
+            <h3 class="question">Milyen papírok kellenek a bérléshez?</h3>
+            <p class="answer">Személyi igazolvány, legalább 2 éves jogosítvány és egy bankkártya a kaucióhoz.</p>
 
-            <h3 class="kerdes">Kipróbálhatom az autót vásárlás előtt?</h3>
-            <p class="valasz">Igen, előzetes egyeztetés után ingyenes tesztvezetést biztosítunk.</p>
+            <h3 class="question">Kipróbálhatom az autót vásárlás előtt?</h3>
+            <p class="answer">Igen, előzetes egyeztetés után ingyenes tesztvezetést biztosítunk.</p>
 
-            <h3 class="kerdes">Mi van, ha bérlés közben elromlik az autó?</h3>
-            <p class="valasz">Hívd a 0–24 órás segélyvonalunkat, és 4 órán belül csereautót adunk.</p>
+            <h3 class="question">Mi van, ha bérlés közben elromlik az autó?</h3>
+            <p class="answer">Hívd a 0–24 órás segélyvonalunkat, és 4 órán belül csereautót adunk.</p>
         </div>
 
         <p style="text-align: center;">
@@ -106,7 +106,7 @@
 
     </main>
 
-    <footer id="lablec">
+    <footer id="footer">
         <p>AutoDrive Kft. · 1117 Budapest, Infopark sétány 7. · <a href="mailto:info@autodrive.hu">info@autodrive.hu</a></p>
     </footer>
 

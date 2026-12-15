@@ -6,21 +6,21 @@
     <title>AutoDrive – Főoldal</title>
     <link rel="stylesheet" href="css/style.css">
     <style>
-        .nyitokep {
+        .hero {
             background-color: #0f172a;
             color: #ffffff;
             padding: 60px 0;
         }
-        .nyitokep h1 {
+        .hero h1 {
             color: #ffffff;
             font-size: 38px;
         }
-        .nyitokep p {
+        .hero p {
             color: #cbd5e1;
             max-width: 620px;
             font-size: 18px;
         }
-        #feltetelek {
+        #terms {
             display: none;
             margin-top: 16px;
         }
@@ -28,8 +28,8 @@
 </head>
 <body>
 
-    <header id="fejlec">
-        <div class="tartalom">
+    <header id="header">
+        <div class="container">
             <a href="index.html" id="logo">Auto<span>Drive</span></a>
             <nav>
                 <ul id="menu">
@@ -42,23 +42,23 @@
         </div>
     </header>
 
-    <div class="nyitokep">
-        <div class="tartalom">
+    <div class="hero">
+        <div class="container">
             <h1>Bérelj vagy vásárolj – egy helyen!</h1>
             <p>Az AutoDrive budapesti autókölcsönző és használtautó-kereskedés. Minden autónk
                 kibérelhető néhány napra, és meg is vásárolható.</p>
-            <a href="flotta.html" class="gomb" style="margin-top: 10px;">Megnézem az autókat</a>
+            <a href="flotta.html" class="btn" style="margin-top: 10px;">Megnézem az autókat</a>
         </div>
     </div>
 
-    <main class="tartalom" style="margin-top: 32px;">
+    <main class="container" style="margin-top: 32px;">
 
-        <div class="doboz">
+        <div class="box">
             <h2>Miért minket válassz?</h2>
             <p>
                 2012 óta foglalkozunk autókölcsönzéssel. Autóinkat rendszeresen szervizeljük, és amikor
                 egy autó kikerül a kölcsönzésből, átvizsgálás után eladásra kínáljuk. Így a vásárló
-                <span class="kiemeles">pontosan ismeri az autó előéletét</span>.
+                <span class="highlight">pontosan ismeri az autó előéletét</span>.
             </p>
             <ul>
                 <li>Korlátlan kilométer a bérlés teljes ideje alatt</li>
@@ -70,82 +70,82 @@
 
         <h2>Most elérhető autóink</h2>
         <p>Válogatás a jelenleg azonnal elvihető autóinkból. A teljes listát és a vételárakat a <a href="flotta.html">flotta</a> oldalon találod.</p>
-        <div class="racs" id="auto-racs">
-            <div class="auto-kartya">
+        <div class="grid" id="car-grid">
+            <div class="car-card">
                 <img src="img/toyota-corolla.svg" alt="Toyota Corolla Hybrid">
                 <div>
-                    <span class="cimke">Hibrid</span>
+                    <span class="badge">Hibrid</span>
                     <h3>Toyota Corolla Hybrid</h3>
                     <p>Csendes és takarékos, ideális városi használatra.</p>
-                    <p class="ar">16 500 Ft / nap</p>
+                    <p class="price">16 500 Ft / nap</p>
                 </div>
             </div>
-            <div class="auto-kartya">
+            <div class="car-card">
                 <img src="img/vw-golf.svg" alt="Volkswagen Golf 8">
                 <div>
-                    <span class="cimke">Benzin</span>
+                    <span class="badge">Benzin</span>
                     <h3>Volkswagen Golf 8</h3>
                     <p>Fürge, könnyen parkolható kompakt autó.</p>
-                    <p class="ar">12 900 Ft / nap</p>
+                    <p class="price">12 900 Ft / nap</p>
                 </div>
             </div>
-            <div class="auto-kartya">
+            <div class="car-card">
                 <img src="img/kia-sportage.svg" alt="Kia Sportage">
                 <div>
-                    <span class="cimke">Benzin</span>
+                    <span class="badge">Benzin</span>
                     <h3>Kia Sportage</h3>
                     <p>Tágas SUV családoknak, sok csomagtérrel.</p>
-                    <p class="ar">21 900 Ft / nap</p>
+                    <p class="price">21 900 Ft / nap</p>
                 </div>
             </div>
-            <div class="auto-kartya">
+            <div class="car-card">
                 <img src="img/tesla-model3.svg" alt="Tesla Model 3">
                 <div>
-                    <span class="cimke">Elektromos</span>
+                    <span class="badge">Elektromos</span>
                     <h3>Tesla Model 3</h3>
                     <p>Elektromos, 448 km hatótávval.</p>
-                    <p class="ar">24 900 Ft / nap</p>
+                    <p class="price">24 900 Ft / nap</p>
                 </div>
             </div>
-            <div class="auto-kartya">
+            <div class="car-card">
                 <img src="img/bmw-320d.svg" alt="BMW 320d">
                 <div>
-                    <span class="cimke">Dízel</span>
+                    <span class="badge">Dízel</span>
                     <h3>BMW 320d</h3>
                     <p>Kényelmes prémium szedán hosszú utakra.</p>
-                    <p class="ar">23 900 Ft / nap</p>
+                    <p class="price">23 900 Ft / nap</p>
                 </div>
             </div>
-            <div class="auto-kartya">
+            <div class="car-card">
                 <img src="img/dacia-duster.svg" alt="Dacia Duster">
                 <div>
-                    <span class="cimke">Benzin</span>
+                    <span class="badge">Benzin</span>
                     <h3>Dacia Duster</h3>
                     <p>Strapabíró SUV, vidéki utakra is jó.</p>
-                    <p class="ar">13 900 Ft / nap</p>
+                    <p class="price">13 900 Ft / nap</p>
                 </div>
             </div>
-            <div class="auto-kartya">
+            <div class="car-card">
                 <img src="img/renault-clio.svg" alt="Renault Clio">
                 <div>
-                    <span class="cimke">Benzin</span>
+                    <span class="badge">Benzin</span>
                     <h3>Renault Clio</h3>
                     <p>A legkedvezőbb árú autónk, városba tökéletes.</p>
-                    <p class="ar">9 900 Ft / nap</p>
+                    <p class="price">9 900 Ft / nap</p>
                 </div>
             </div>
-            <div class="auto-kartya">
+            <div class="car-card">
                 <img src="img/ford-focus.svg" alt="Ford Focus Kombi">
                 <div>
-                    <span class="cimke">Dízel</span>
+                    <span class="badge">Dízel</span>
                     <h3>Ford Focus Kombi</h3>
                     <p>Nagy csomagtartó, alacsony fogyasztás.</p>
-                    <p class="ar">12 500 Ft / nap</p>
+                    <p class="price">12 500 Ft / nap</p>
                 </div>
             </div>
         </div>
 
-        <div class="doboz" style="margin-top: 32px;">
+        <div class="box" style="margin-top: 32px;">
             <h2>Hogyan működik?</h2>
             <ol>
                 <li>Válaszd ki az autót a <a href="flotta.html">flotta</a> oldalon.</li>
@@ -154,9 +154,9 @@
                 <li>Vedd át az autót, és indulhatsz!</li>
             </ol>
 
-            <button type="button" class="gomb gomb-sotet" id="feltetel-gomb">Bérlési feltételek mutatása</button>
+            <button type="button" class="btn btn-dark" id="terms-btn">Bérlési feltételek mutatása</button>
 
-            <div id="feltetelek">
+            <div id="terms">
                 <p>A bérléshez legalább <strong>21 éves</strong> kornak és <strong>2 éves</strong> jogosítványnak kell lennie.
                     A kaució 100 000 Ft, amelyet bankkártyán zárolunk. 7 napnál hosszabb bérlésnél 10% kedvezményt adunk.</p>
             </div>
@@ -164,7 +164,7 @@
 
     </main>
 
-    <footer id="lablec">
+    <footer id="footer">
         <p>AutoDrive Kft. · 1117 Budapest, Infopark sétány 7. · <a href="mailto:info@autodrive.hu">info@autodrive.hu</a></p>
     </footer>
 
